@@ -1,53 +1,11 @@
 {
-  "updatedAt": "2026-11-29T21:28:19.321677+00:00",
+  "updatedAt": "2026-11-30T02:56:44.388176+00:00",
   "dataState": "live",
   "sourceNote": "National Weather Service city + corridor forecast/alert screen; DOT/511 links supplied for verification.",
   "changes": [
     {
-      "id": "CA-south-lake-tahoe",
-      "name": "South Lake Tahoe",
-      "state": "CA",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "CA-susanville",
-      "name": "Susanville",
-      "state": "CA",
-      "from": "CLEAR",
-      "to": "PREPARE"
-    },
-    {
-      "id": "CA-truckee",
-      "name": "Truckee",
-      "state": "CA",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "CO-castle-rock",
-      "name": "Castle Rock",
-      "state": "CO",
-      "from": "WATCH",
-      "to": "CLEAR"
-    },
-    {
-      "id": "CO-colorado-springs",
-      "name": "Colorado Springs",
-      "state": "CO",
-      "from": "WATCH",
-      "to": "CLEAR"
-    },
-    {
       "id": "CO-denver",
       "name": "Denver",
-      "state": "CO",
-      "from": "PREPARE",
-      "to": "CLEAR"
-    },
-    {
-      "id": "CO-durango",
-      "name": "Durango",
       "state": "CO",
       "from": "CLEAR",
       "to": "WATCH"
@@ -56,168 +14,49 @@
       "id": "CO-grand-junction",
       "name": "Grand Junction",
       "state": "CO",
-      "from": "PREPARE",
-      "to": "CLEAR"
+      "from": "CLEAR",
+      "to": "WATCH"
     },
     {
       "id": "CO-lakewood",
       "name": "Lakewood",
       "state": "CO",
+      "from": "CLEAR",
+      "to": "WATCH"
+    },
+    {
+      "id": "ID-coeur-d-alene",
+      "name": "Coeur d'Alene",
+      "state": "ID",
       "from": "PREPARE",
-      "to": "CLEAR"
+      "to": "WATCH"
     },
     {
-      "id": "CO-montrose",
-      "name": "Montrose",
-      "state": "CO",
+      "id": "ID-post-falls",
+      "name": "Post Falls",
+      "state": "ID",
+      "from": "PREPARE",
+      "to": "WATCH"
+    },
+    {
+      "id": "MT-bozeman",
+      "name": "Bozeman",
+      "state": "MT",
       "from": "CLEAR",
       "to": "WATCH"
     },
     {
-      "id": "CO-monument",
-      "name": "Monument",
-      "state": "CO",
-      "from": "WATCH",
-      "to": "CLEAR"
-    },
-    {
-      "id": "CO-pagosa-springs",
-      "name": "Pagosa Springs",
-      "state": "CO",
-      "from": "CLEAR",
-      "to": "WATCH"
-    },
-    {
-      "id": "ID-ammon",
-      "name": "Ammon",
-      "state": "ID",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "ID-pocatello",
-      "name": "Pocatello",
-      "state": "ID",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "MT-columbia-falls",
-      "name": "Columbia Falls",
-      "state": "MT",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "MT-kalispell",
-      "name": "Kalispell",
-      "state": "MT",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "MT-whitefish",
-      "name": "Whitefish",
-      "state": "MT",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "NV-elko",
-      "name": "Elko",
-      "state": "NV",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "NV-winnemucca",
-      "name": "Winnemucca",
-      "state": "NV",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "OR-la-pine",
-      "name": "La Pine",
+      "id": "OR-portland",
+      "name": "Portland",
       "state": "OR",
-      "from": "CLEAR",
-      "to": "WATCH"
-    },
-    {
-      "id": "UT-logan",
-      "name": "Logan",
-      "state": "UT",
       "from": "WATCH",
       "to": "PREPARE"
     },
     {
-      "id": "UT-salt-lake",
-      "name": "Salt Lake",
-      "state": "UT",
+      "id": "OR-sandy",
+      "name": "Sandy",
+      "state": "OR",
       "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "UT-santaquin",
-      "name": "Santaquin",
-      "state": "UT",
-      "from": "CLEAR",
-      "to": "WATCH"
-    },
-    {
-      "id": "UT-woods-cross",
-      "name": "Woods Cross",
-      "state": "UT",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "WA-ellensburg",
-      "name": "Ellensburg",
-      "state": "WA",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "WA-monroe",
-      "name": "Monroe",
-      "state": "WA",
-      "from": "WATCH",
-      "to": "CLEAR"
-    },
-    {
-      "id": "WA-north-bend",
-      "name": "North Bend",
-      "state": "WA",
-      "from": "WATCH",
-      "to": "PREPARE"
-    },
-    {
-      "id": "WA-spokane",
-      "name": "Spokane",
-      "state": "WA",
-      "from": "WATCH",
-      "to": "CLEAR"
-    },
-    {
-      "id": "WA-spokane-valley",
-      "name": "Spokane Valley",
-      "state": "WA",
-      "from": "WATCH",
-      "to": "CLEAR"
-    },
-    {
-      "id": "WA-wenatchee",
-      "name": "Wenatchee",
-      "state": "WA",
-      "from": "WATCH",
-      "to": "CLEAR"
-    },
-    {
-      "id": "WY-evanston",
-      "name": "Evanston",
-      "state": "WY",
-      "from": "CLEAR",
       "to": "PREPARE"
     }
   ],
@@ -247,10 +86,10 @@
       "notes": [],
       "status": "WATCH",
       "reason": "Winter precipitation signal within 72 hours",
-      "timing": "2026-12-01T00:00:00-09:00",
+      "timing": "2026-12-01T03:00:00-09:00",
       "forecast": "Slight Chance Light Snow; Chance Light Snow",
       "alerts": [],
-      "temperatureMin": 27,
+      "temperatureMin": 29,
       "maxPrecipProbability": 100,
       "maxWindMph": 10,
       "lat": 58.30194,
@@ -265,7 +104,7 @@
           "routes": "Egan Dr / Glacier Hwy",
           "status": "WATCH",
           "reason": "Winter precipitation signal within 72 hours",
-          "timing": "2026-12-01T00:00:00-09:00",
+          "timing": "2026-12-01T03:00:00-09:00",
           "forecast": "Slight Chance Light Snow; Chance Light Snow",
           "triggerPoint": "Juneau, Alaska",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=58.3019&lon=-134.4197",
@@ -384,8 +223,8 @@
       "notes": [],
       "status": "PREPARE",
       "reason": "Corridor signal \u2014 Mammoth / Bishop corridor: Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T16:00:00-08:00",
-      "forecast": "Chance Light Snow",
+      "timing": "2026-11-29T19:00:00-08:00",
+      "forecast": "Chance Light Snow; Light Snow",
       "alerts": [],
       "temperatureMin": 33,
       "maxPrecipProbability": 89,
@@ -402,8 +241,8 @@
           "routes": "US-395",
           "status": "PREPARE",
           "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T16:00:00-08:00",
-          "forecast": "Chance Light Snow",
+          "timing": "2026-11-29T19:00:00-08:00",
+          "forecast": "Chance Light Snow; Light Snow",
           "triggerPoint": "Mammoth Lakes, California",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=37.6486&lon=-118.9721",
           "impactedMarkets": [
@@ -448,7 +287,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 45,
-      "maxPrecipProbability": 100,
+      "maxPrecipProbability": 96,
       "maxWindMph": 14,
       "lat": 40.58654,
       "lon": -122.39168,
@@ -508,7 +347,7 @@
       "alerts": [
         {
           "event": "Wind Advisory",
-          "headline": "Wind Advisory issued November 29 at 10:17AM PST until November 30 at 10:00AM PST by NWS Reno NV",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
           "severity": "Moderate",
           "ends": "2026-11-30T10:00:00-08:00"
         }
@@ -573,13 +412,13 @@
       "alerts": [
         {
           "event": "Wind Advisory",
-          "headline": "Wind Advisory issued November 29 at 10:17AM PST until November 30 at 1:00PM PST by NWS Reno NV",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 1:00PM PST by NWS Reno NV",
           "severity": "Moderate",
           "ends": "2026-11-30T13:00:00-08:00"
         }
       ],
       "temperatureMin": 28,
-      "maxPrecipProbability": 96,
+      "maxPrecipProbability": 89,
       "maxWindMph": 20,
       "lat": 40.41628,
       "lon": -120.65301,
@@ -640,7 +479,7 @@
       "alerts": [
         {
           "event": "Wind Advisory",
-          "headline": "Wind Advisory issued November 29 at 10:17AM PST until November 30 at 10:00AM PST by NWS Reno NV",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
           "severity": "Moderate",
           "ends": "2026-11-30T10:00:00-08:00"
         }
@@ -771,7 +610,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 28,
-      "maxPrecipProbability": 1,
+      "maxPrecipProbability": 15,
       "maxWindMph": 8,
       "lat": 39.98526,
       "lon": -104.82053,
@@ -830,7 +669,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 33,
-      "maxPrecipProbability": 2,
+      "maxPrecipProbability": 27,
       "maxWindMph": 12,
       "lat": 39.37221,
       "lon": -104.85609,
@@ -890,7 +729,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 25,
-      "maxPrecipProbability": 3,
+      "maxPrecipProbability": 35,
       "maxWindMph": 10,
       "lat": 38.83388,
       "lon": -104.82136,
@@ -944,13 +783,13 @@
         "https://www.lesschwab.com/stores/co"
       ],
       "notes": [],
-      "status": "CLEAR",
-      "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": null,
-      "forecast": null,
+      "status": "WATCH",
+      "reason": "Corridor signal \u2014 I-70 mountain corridor: Winter precipitation signal within 72 hours",
+      "timing": "2026-12-02T17:00:00-07:00",
+      "forecast": "Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 32,
-      "maxPrecipProbability": 1,
+      "maxPrecipProbability": 16,
       "maxWindMph": 7,
       "lat": 39.73915,
       "lon": -104.9847,
@@ -962,10 +801,10 @@
           "id": "co-i-70-mountain-corridor",
           "name": "I-70 mountain corridor",
           "routes": "I-70",
-          "status": "CLEAR",
-          "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
+          "timing": "2026-12-02T17:00:00-07:00",
+          "forecast": "Chance Snow Showers",
           "triggerPoint": "Georgetown, Colorado",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=39.7061&lon=-105.6975",
           "impactedMarkets": [
@@ -976,10 +815,12 @@
         }
       ],
       "trigger": {
-        "type": "market",
-        "name": "Denver"
+        "type": "corridor",
+        "name": "I-70 mountain corridor",
+        "routes": "I-70",
+        "point": "Georgetown, Colorado"
       },
-      "prAction": "No action. Keep in the broad market screen."
+      "prAction": "Monitor the next forecast cycle for I-70 mountain corridor; no outreach yet unless road impacts strengthen."
     },
     {
       "id": "CO-durango",
@@ -1090,13 +931,13 @@
         "https://www.lesschwab.com/stores/co"
       ],
       "notes": [],
-      "status": "CLEAR",
-      "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": null,
-      "forecast": null,
+      "status": "WATCH",
+      "reason": "Corridor signal \u2014 I-70 mountain corridor: Winter precipitation signal within 72 hours",
+      "timing": "2026-12-02T17:00:00-07:00",
+      "forecast": "Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 31,
-      "maxPrecipProbability": 22,
+      "maxPrecipProbability": 47,
       "maxWindMph": 15,
       "lat": 39.06387,
       "lon": -108.55065,
@@ -1108,10 +949,10 @@
           "id": "co-i-70-mountain-corridor",
           "name": "I-70 mountain corridor",
           "routes": "I-70",
-          "status": "CLEAR",
-          "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
+          "timing": "2026-12-02T17:00:00-07:00",
+          "forecast": "Chance Snow Showers",
           "triggerPoint": "Georgetown, Colorado",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=39.7061&lon=-105.6975",
           "impactedMarkets": [
@@ -1136,10 +977,12 @@
         }
       ],
       "trigger": {
-        "type": "market",
-        "name": "Grand Junction"
+        "type": "corridor",
+        "name": "I-70 mountain corridor",
+        "routes": "I-70",
+        "point": "Georgetown, Colorado"
       },
-      "prAction": "No action. Keep in the broad market screen."
+      "prAction": "Monitor the next forecast cycle for I-70 mountain corridor; no outreach yet unless road impacts strengthen."
     },
     {
       "id": "CO-lakewood",
@@ -1164,13 +1007,13 @@
         "https://www.lesschwab.com/stores/co"
       ],
       "notes": [],
-      "status": "CLEAR",
-      "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": null,
-      "forecast": null,
+      "status": "WATCH",
+      "reason": "Corridor signal \u2014 I-70 mountain corridor: Winter precipitation signal within 72 hours",
+      "timing": "2026-12-02T17:00:00-07:00",
+      "forecast": "Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 31,
-      "maxPrecipProbability": 2,
+      "maxPrecipProbability": 19,
       "maxWindMph": 7,
       "lat": 39.70471,
       "lon": -105.08137,
@@ -1182,10 +1025,10 @@
           "id": "co-i-70-mountain-corridor",
           "name": "I-70 mountain corridor",
           "routes": "I-70",
-          "status": "CLEAR",
-          "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
+          "timing": "2026-12-02T17:00:00-07:00",
+          "forecast": "Chance Snow Showers",
           "triggerPoint": "Georgetown, Colorado",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=39.7061&lon=-105.6975",
           "impactedMarkets": [
@@ -1196,10 +1039,12 @@
         }
       ],
       "trigger": {
-        "type": "market",
-        "name": "Lakewood"
+        "type": "corridor",
+        "name": "I-70 mountain corridor",
+        "routes": "I-70",
+        "point": "Georgetown, Colorado"
       },
-      "prAction": "No action. Keep in the broad market screen."
+      "prAction": "Monitor the next forecast cycle for I-70 mountain corridor; no outreach yet unless road impacts strengthen."
     },
     {
       "id": "CO-montrose",
@@ -1230,7 +1075,7 @@
       "forecast": "Slight Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 30,
-      "maxPrecipProbability": 27,
+      "maxPrecipProbability": 77,
       "maxWindMph": 10,
       "lat": 38.47832,
       "lon": -107.87617,
@@ -1291,7 +1136,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 29,
-      "maxPrecipProbability": 3,
+      "maxPrecipProbability": 37,
       "maxWindMph": 15,
       "lat": 39.09166,
       "lon": -104.87276,
@@ -1410,8 +1255,8 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 21,
-      "maxPrecipProbability": 0,
-      "maxWindMph": 9,
+      "maxPrecipProbability": 15,
+      "maxWindMph": 7,
       "lat": 40.62554,
       "lon": -103.20771,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=40.6255&lon=-103.2077",
@@ -1588,10 +1433,10 @@
         "https://www.lesschwab.com/stores/id"
       ],
       "notes": [],
-      "status": "PREPARE",
-      "reason": "Corridor signal \u2014 Lookout Pass: Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T14:00:00-08:00",
-      "forecast": "Chance Rain And Snow; Rain And Snow",
+      "status": "WATCH",
+      "reason": "Corridor signal \u2014 Lookout Pass: Winter precipitation signal within 72 hours",
+      "timing": "2026-12-01T01:00:00-08:00",
+      "forecast": "Rain And Snow; Chance Rain And Snow",
       "alerts": [],
       "temperatureMin": 36,
       "maxPrecipProbability": 100,
@@ -1621,10 +1466,10 @@
           "id": "id-lookout-pass",
           "name": "Lookout Pass",
           "routes": "I-90",
-          "status": "PREPARE",
-          "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T14:00:00-08:00",
-          "forecast": "Chance Rain And Snow; Rain And Snow",
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
+          "timing": "2026-12-01T01:00:00-08:00",
+          "forecast": "Rain And Snow; Chance Rain And Snow",
           "triggerPoint": "Wallace, Idaho",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=47.4741&lon=-115.9279",
           "impactedMarkets": [
@@ -1639,7 +1484,7 @@
         "routes": "I-90",
         "point": "Wallace, Idaho"
       },
-      "prAction": "Line up a local store spokesperson and verify road conditions for Lookout Pass; prepare an outreach angle."
+      "prAction": "Monitor the next forecast cycle for Lookout Pass; no outreach yet unless road impacts strengthen."
     },
     {
       "id": "ID-grangeville",
@@ -1666,7 +1511,7 @@
       "notes": [],
       "status": "CLEAR",
       "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": "2026-11-29T17:00:00-08:00",
+      "timing": "2026-11-29T19:00:00-08:00",
       "forecast": "Slight Chance Freezing Rain",
       "alerts": [],
       "temperatureMin": 31,
@@ -1967,10 +1812,10 @@
         "https://www.lesschwab.com/stores/id"
       ],
       "notes": [],
-      "status": "PREPARE",
-      "reason": "Corridor signal \u2014 Lookout Pass: Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T14:00:00-08:00",
-      "forecast": "Chance Rain And Snow; Rain And Snow",
+      "status": "WATCH",
+      "reason": "Corridor signal \u2014 Lookout Pass: Winter precipitation signal within 72 hours",
+      "timing": "2026-12-01T01:00:00-08:00",
+      "forecast": "Rain And Snow; Chance Rain And Snow",
       "alerts": [],
       "temperatureMin": 34,
       "maxPrecipProbability": 100,
@@ -2000,10 +1845,10 @@
           "id": "id-lookout-pass",
           "name": "Lookout Pass",
           "routes": "I-90",
-          "status": "PREPARE",
-          "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T14:00:00-08:00",
-          "forecast": "Chance Rain And Snow; Rain And Snow",
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
+          "timing": "2026-12-01T01:00:00-08:00",
+          "forecast": "Rain And Snow; Chance Rain And Snow",
           "triggerPoint": "Wallace, Idaho",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=47.4741&lon=-115.9279",
           "impactedMarkets": [
@@ -2018,7 +1863,7 @@
         "routes": "I-90",
         "point": "Wallace, Idaho"
       },
-      "prAction": "Line up a local store spokesperson and verify road conditions for Lookout Pass; prepare an outreach angle."
+      "prAction": "Monitor the next forecast cycle for Lookout Pass; no outreach yet unless road impacts strengthen."
     },
     {
       "id": "MN-apple-valley",
@@ -2048,8 +1893,8 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 24,
-      "maxPrecipProbability": 6,
+      "temperatureMin": 28,
+      "maxPrecipProbability": 2,
       "maxWindMph": 10,
       "lat": 44.73191,
       "lon": -93.21772,
@@ -2168,7 +2013,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 26,
-      "maxPrecipProbability": 7,
+      "maxPrecipProbability": 2,
       "maxWindMph": 10,
       "lat": 45.1608,
       "lon": -93.23495,
@@ -2226,17 +2071,10 @@
       "reason": "No meaningful winter-weather signal in the next 72 hours",
       "timing": null,
       "forecast": null,
-      "alerts": [
-        {
-          "event": "Wind Advisory",
-          "headline": "Wind Advisory issued November 28 at 11:15PM CST until November 29 at 6:00PM CST by NWS Little Rock AR",
-          "severity": "Moderate",
-          "ends": "2026-11-29T18:00:00-06:00"
-        }
-      ],
+      "alerts": [],
       "temperatureMin": 36,
       "maxPrecipProbability": 0,
-      "maxWindMph": 20,
+      "maxWindMph": 10,
       "lat": 33.629,
       "lon": -91.79096,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=33.6290&lon=-91.7910",
@@ -2290,11 +2128,11 @@
       "notes": [],
       "status": "CLEAR",
       "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": null,
-      "forecast": null,
+      "timing": "2026-11-29T21:00:00-06:00",
+      "forecast": "Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 15,
-      "maxPrecipProbability": 1,
+      "maxPrecipProbability": 16,
       "maxWindMph": 12,
       "lat": 46.87386,
       "lon": -96.76951,
@@ -2308,8 +2146,8 @@
           "routes": "I-94",
           "status": "CLEAR",
           "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "timing": "2026-11-29T21:00:00-06:00",
+          "forecast": "Chance Snow Showers",
           "triggerPoint": "Moorhead, Minnesota",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=46.8739&lon=-96.7695",
           "impactedMarkets": [
@@ -2351,8 +2189,8 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 26,
-      "maxPrecipProbability": 6,
+      "temperatureMin": 29,
+      "maxPrecipProbability": 2,
       "maxWindMph": 10,
       "lat": 44.8833,
       "lon": -93.283,
@@ -2411,8 +2249,8 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 23,
-      "maxPrecipProbability": 4,
+      "temperatureMin": 24,
+      "maxPrecipProbability": 5,
       "maxWindMph": 10,
       "lat": 45.62163,
       "lon": -94.20694,
@@ -2470,8 +2308,8 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 22,
-      "maxPrecipProbability": 1,
+      "temperatureMin": 24,
+      "maxPrecipProbability": 0,
       "maxWindMph": 15,
       "lat": 43.61996,
       "lon": -95.5964,
@@ -2530,10 +2368,10 @@
         "https://www.lesschwab.com/stores/mt"
       ],
       "notes": [],
-      "status": "CLEAR",
-      "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": "2026-11-29T16:00:00-07:00",
-      "forecast": "Slight Chance Light Snow",
+      "status": "WATCH",
+      "reason": "Corridor signal \u2014 Bozeman Pass: Winter precipitation signal within 72 hours",
+      "timing": "2026-11-29T20:00:00-07:00",
+      "forecast": "Slight Chance Rain And Snow Showers",
       "alerts": [],
       "temperatureMin": 21,
       "maxPrecipProbability": 28,
@@ -2563,8 +2401,8 @@
           "id": "mt-bozeman-pass",
           "name": "Bozeman Pass",
           "routes": "I-90",
-          "status": "CLEAR",
-          "reason": "No meaningful winter-weather signal in the next 72 hours",
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
           "timing": "2026-11-29T20:00:00-07:00",
           "forecast": "Slight Chance Rain And Snow Showers",
           "triggerPoint": "Livingston, Montana",
@@ -2575,10 +2413,12 @@
         }
       ],
       "trigger": {
-        "type": "market",
-        "name": "Bozeman"
+        "type": "corridor",
+        "name": "Bozeman Pass",
+        "routes": "I-90",
+        "point": "Livingston, Montana"
       },
-      "prAction": "No action. Keep in the broad market screen."
+      "prAction": "Monitor the next forecast cycle for Bozeman Pass; no outreach yet unless road impacts strengthen."
     },
     {
       "id": "MT-butte",
@@ -2609,7 +2449,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 22,
-      "maxPrecipProbability": 12,
+      "maxPrecipProbability": 6,
       "maxWindMph": 8,
       "lat": 46.00382,
       "lon": -112.53474,
@@ -2664,8 +2504,8 @@
       "notes": [],
       "status": "PREPARE",
       "reason": "Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T17:00:00-07:00",
-      "forecast": "Chance Light Snow",
+      "timing": "2026-11-29T20:00:00-07:00",
+      "forecast": "Chance Light Snow; Chance Rain And Snow; Rain And Snow Likely",
       "alerts": [],
       "temperatureMin": 31,
       "maxPrecipProbability": 95,
@@ -2682,8 +2522,8 @@
           "routes": "US-2",
           "status": "PREPARE",
           "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T16:00:00-07:00",
-          "forecast": "Slight Chance Light Snow",
+          "timing": "2026-11-29T21:00:00-07:00",
+          "forecast": "Slight Chance Light Snow; Chance Light Snow",
           "triggerPoint": "East Glacier Park, Montana",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=48.4414&lon=-113.2181",
           "impactedMarkets": [
@@ -2782,8 +2622,8 @@
       "notes": [],
       "status": "PREPARE",
       "reason": "Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T17:00:00-07:00",
-      "forecast": "Chance Light Snow",
+      "timing": "2026-11-29T20:00:00-07:00",
+      "forecast": "Chance Light Snow; Rain And Snow Likely; Chance Rain And Snow; Chance Freezing Rain",
       "alerts": [],
       "temperatureMin": 32,
       "maxPrecipProbability": 85,
@@ -2800,8 +2640,8 @@
           "routes": "US-2",
           "status": "PREPARE",
           "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T16:00:00-07:00",
-          "forecast": "Slight Chance Light Snow",
+          "timing": "2026-11-29T21:00:00-07:00",
+          "forecast": "Slight Chance Light Snow; Chance Light Snow",
           "triggerPoint": "East Glacier Park, Montana",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=48.4414&lon=-113.2181",
           "impactedMarkets": [
@@ -2842,8 +2682,8 @@
       "notes": [],
       "status": "PREPARE",
       "reason": "Corridor signal \u2014 Lookout Pass: Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T15:00:00-07:00",
-      "forecast": "Slight Chance Rain And Snow; Slight Chance Freezing Rain",
+      "timing": "2026-11-29T20:00:00-07:00",
+      "forecast": "Slight Chance Freezing Rain",
       "alerts": [],
       "temperatureMin": 31,
       "maxPrecipProbability": 40,
@@ -2860,8 +2700,8 @@
           "routes": "I-90",
           "status": "PREPARE",
           "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T15:00:00-07:00",
-          "forecast": "Slight Chance Rain And Snow; Slight Chance Freezing Rain",
+          "timing": "2026-11-29T20:00:00-07:00",
+          "forecast": "Slight Chance Freezing Rain",
           "triggerPoint": "Superior, Montana",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=47.1916&lon=-114.8918",
           "impactedMarkets": [
@@ -2902,8 +2742,8 @@
       "notes": [],
       "status": "PREPARE",
       "reason": "Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T17:00:00-07:00",
-      "forecast": "Chance Light Snow",
+      "timing": "2026-11-29T20:00:00-07:00",
+      "forecast": "Chance Light Snow; Slight Chance Freezing Rain",
       "alerts": [],
       "temperatureMin": 32,
       "maxPrecipProbability": 91,
@@ -2920,8 +2760,8 @@
           "routes": "US-2",
           "status": "PREPARE",
           "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T16:00:00-07:00",
-          "forecast": "Slight Chance Light Snow",
+          "timing": "2026-11-29T21:00:00-07:00",
+          "forecast": "Slight Chance Light Snow; Chance Light Snow",
           "triggerPoint": "East Glacier Park, Montana",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=48.4414&lon=-113.2181",
           "impactedMarkets": [
@@ -2965,7 +2805,7 @@
       "timing": "2026-12-01T06:00:00-06:00",
       "forecast": "Slight Chance Light Snow",
       "alerts": [],
-      "temperatureMin": 25,
+      "temperatureMin": 23,
       "maxPrecipProbability": 20,
       "maxWindMph": 12,
       "lat": 46.80833,
@@ -3025,7 +2865,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 18,
-      "maxPrecipProbability": 1,
+      "maxPrecipProbability": 12,
       "maxWindMph": 17,
       "lat": 48.11278,
       "lon": -98.86512,
@@ -3083,7 +2923,7 @@
       "timing": "2026-12-01T02:00:00-07:00",
       "forecast": "Slight Chance Light Snow",
       "alerts": [],
-      "temperatureMin": 26,
+      "temperatureMin": 23,
       "maxPrecipProbability": 20,
       "maxWindMph": 16,
       "lat": 46.87918,
@@ -3138,11 +2978,11 @@
       "notes": [],
       "status": "CLEAR",
       "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": null,
-      "forecast": null,
+      "timing": "2026-11-29T21:00:00-06:00",
+      "forecast": "Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 15,
-      "maxPrecipProbability": 1,
+      "maxPrecipProbability": 16,
       "maxWindMph": 12,
       "lat": 46.87719,
       "lon": -96.7898,
@@ -3156,8 +2996,8 @@
           "routes": "I-94 / I-29",
           "status": "CLEAR",
           "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "timing": "2026-11-29T21:00:00-06:00",
+          "forecast": "Chance Snow Showers",
           "triggerPoint": "Fargo, North Dakota",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=46.8772&lon=-96.7898",
           "impactedMarkets": [
@@ -3201,7 +3041,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 14,
-      "maxPrecipProbability": 1,
+      "maxPrecipProbability": 14,
       "maxWindMph": 10,
       "lat": 47.92526,
       "lon": -97.03285,
@@ -3319,7 +3159,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 15,
-      "maxPrecipProbability": 1,
+      "maxPrecipProbability": 14,
       "maxWindMph": 13,
       "lat": 46.87497,
       "lon": -96.90036,
@@ -3333,8 +3173,8 @@
           "routes": "I-94 / I-29",
           "status": "CLEAR",
           "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "timing": "2026-11-29T21:00:00-06:00",
+          "forecast": "Chance Snow Showers",
           "triggerPoint": "Fargo, North Dakota",
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=46.8772&lon=-96.7898",
           "impactedMarkets": [
@@ -3437,7 +3277,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 25,
-      "maxPrecipProbability": 0,
+      "maxPrecipProbability": 3,
       "maxWindMph": 10,
       "lat": 41.12389,
       "lon": -100.76542,
@@ -3495,7 +3335,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 27,
-      "maxPrecipProbability": 0,
+      "maxPrecipProbability": 1,
       "maxWindMph": 13,
       "lat": 41.15444,
       "lon": -96.04224,
@@ -3613,7 +3453,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 25,
-      "maxPrecipProbability": 2,
+      "maxPrecipProbability": 5,
       "maxWindMph": 15,
       "lat": 41.14276,
       "lon": -102.97798,
@@ -3749,10 +3589,17 @@
       "reason": "Winter precipitation signal within 72 hours",
       "timing": "2026-12-01T01:00:00-08:00",
       "forecast": "Rain And Snow Likely; Rain And Snow",
-      "alerts": [],
+      "alerts": [
+        {
+          "event": "Wind Advisory",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
+          "severity": "Moderate",
+          "ends": "2026-11-30T10:00:00-08:00"
+        }
+      ],
       "temperatureMin": 31,
       "maxPrecipProbability": 85,
-      "maxWindMph": 20,
+      "maxWindMph": 25,
       "lat": 39.1638,
       "lon": -119.7674,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=39.1638&lon=-119.7674",
@@ -3867,10 +3714,17 @@
       "reason": "Winter precipitation signal within 72 hours",
       "timing": "2026-12-01T01:00:00-08:00",
       "forecast": "Rain And Snow Likely; Rain And Snow",
-      "alerts": [],
+      "alerts": [
+        {
+          "event": "Wind Advisory",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
+          "severity": "Moderate",
+          "ends": "2026-11-30T10:00:00-08:00"
+        }
+      ],
       "temperatureMin": 28,
       "maxPrecipProbability": 88,
-      "maxWindMph": 20,
+      "maxWindMph": 30,
       "lat": 38.9413,
       "lon": -119.74962,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=38.9413&lon=-119.7496",
@@ -3926,10 +3780,17 @@
       "reason": "Winter precipitation signal within 72 hours",
       "timing": "2026-12-01T01:00:00-08:00",
       "forecast": "Rain And Snow Likely; Rain And Snow",
-      "alerts": [],
+      "alerts": [
+        {
+          "event": "Wind Advisory",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
+          "severity": "Moderate",
+          "ends": "2026-11-30T10:00:00-08:00"
+        }
+      ],
       "temperatureMin": 32,
       "maxPrecipProbability": 82,
-      "maxWindMph": 25,
+      "maxWindMph": 30,
       "lat": 39.52963,
       "lon": -119.8138,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=39.5296&lon=-119.8138",
@@ -3985,10 +3846,17 @@
       "reason": "Winter precipitation signal within 72 hours",
       "timing": "2026-12-01T01:00:00-08:00",
       "forecast": "Rain And Snow Likely; Rain And Snow",
-      "alerts": [],
+      "alerts": [
+        {
+          "event": "Wind Advisory",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
+          "severity": "Moderate",
+          "ends": "2026-11-30T10:00:00-08:00"
+        }
+      ],
       "temperatureMin": 31,
       "maxPrecipProbability": 81,
-      "maxWindMph": 25,
+      "maxWindMph": 30,
       "lat": 39.53491,
       "lon": -119.75269,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=39.5349&lon=-119.7527",
@@ -4135,7 +4003,7 @@
       ],
       "temperatureMin": 35,
       "maxPrecipProbability": 95,
-      "maxWindMph": 26,
+      "maxWindMph": 21,
       "lat": 42.19458,
       "lon": -122.70948,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1946&lon=-122.7095",
@@ -4249,7 +4117,14 @@
       "reason": "No meaningful winter-weather signal in the next 72 hours",
       "timing": null,
       "forecast": null,
-      "alerts": [],
+      "alerts": [
+        {
+          "event": "Special Weather Statement",
+          "headline": "Special Weather Statement issued November 29 at 4:46PM PST by NWS Pendleton OR",
+          "severity": "Moderate",
+          "ends": null
+        }
+      ],
       "temperatureMin": 25,
       "maxPrecipProbability": 86,
       "maxWindMph": 20,
@@ -4502,7 +4377,7 @@
       ],
       "temperatureMin": 35,
       "maxPrecipProbability": 94,
-      "maxWindMph": 18,
+      "maxWindMph": 17,
       "lat": 42.32652,
       "lon": -122.87559,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3265&lon=-122.8756",
@@ -4558,7 +4433,14 @@
       "reason": "No meaningful winter-weather signal in the next 72 hours",
       "timing": null,
       "forecast": null,
-      "alerts": [],
+      "alerts": [
+        {
+          "event": "Special Weather Statement",
+          "headline": "Special Weather Statement issued November 29 at 4:46PM PST by NWS Pendleton OR",
+          "severity": "Moderate",
+          "ends": null
+        }
+      ],
       "temperatureMin": 30,
       "maxPrecipProbability": 83,
       "maxWindMph": 15,
@@ -4619,8 +4501,8 @@
         "https://www.lesschwab.com/stores/or/portland"
       ],
       "notes": [],
-      "status": "WATCH",
-      "reason": "Corridor signal \u2014 Government Camp / Mt. Hood: Winter precipitation signal within 72 hours",
+      "status": "PREPARE",
+      "reason": "Corridor signal \u2014 Government Camp / Mt. Hood: Winter precipitation signal within 24 hours",
       "timing": "2026-11-30T16:00:00-08:00",
       "forecast": "Rain And Snow Likely; Rain And Snow",
       "alerts": [
@@ -4644,8 +4526,8 @@
           "id": "or-government-camp-mt-hood",
           "name": "Government Camp / Mt. Hood",
           "routes": "US-26",
-          "status": "WATCH",
-          "reason": "Winter precipitation signal within 72 hours",
+          "status": "PREPARE",
+          "reason": "Winter precipitation signal within 24 hours",
           "timing": "2026-11-30T16:00:00-08:00",
           "forecast": "Rain And Snow Likely; Rain And Snow",
           "triggerPoint": "Government Camp, Oregon",
@@ -4677,7 +4559,7 @@
         "routes": "US-26",
         "point": "Government Camp, Oregon"
       },
-      "prAction": "Monitor the next forecast cycle for Government Camp / Mt. Hood; no outreach yet unless road impacts strengthen."
+      "prAction": "Line up a local store spokesperson and verify road conditions for Government Camp / Mt. Hood; prepare an outreach angle."
     },
     {
       "id": "OR-sandy",
@@ -4708,8 +4590,8 @@
         "https://www.lesschwab.com/stores/or/portland"
       ],
       "notes": [],
-      "status": "WATCH",
-      "reason": "Corridor signal \u2014 Government Camp / Mt. Hood: Winter precipitation signal within 72 hours",
+      "status": "PREPARE",
+      "reason": "Corridor signal \u2014 Government Camp / Mt. Hood: Winter precipitation signal within 24 hours",
       "timing": "2026-11-30T16:00:00-08:00",
       "forecast": "Rain And Snow Likely; Rain And Snow",
       "alerts": [
@@ -4733,8 +4615,8 @@
           "id": "or-government-camp-mt-hood",
           "name": "Government Camp / Mt. Hood",
           "routes": "US-26",
-          "status": "WATCH",
-          "reason": "Winter precipitation signal within 72 hours",
+          "status": "PREPARE",
+          "reason": "Winter precipitation signal within 24 hours",
           "timing": "2026-11-30T16:00:00-08:00",
           "forecast": "Rain And Snow Likely; Rain And Snow",
           "triggerPoint": "Government Camp, Oregon",
@@ -4766,7 +4648,7 @@
         "routes": "US-26",
         "point": "Government Camp, Oregon"
       },
-      "prAction": "Monitor the next forecast cycle for Government Camp / Mt. Hood; no outreach yet unless road impacts strengthen."
+      "prAction": "Line up a local store spokesperson and verify road conditions for Government Camp / Mt. Hood; prepare an outreach angle."
     },
     {
       "id": "OR-sisters",
@@ -4914,8 +4796,8 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 23,
-      "maxPrecipProbability": 1,
+      "temperatureMin": 22,
+      "maxPrecipProbability": 0,
       "maxWindMph": 15,
       "lat": 43.5947,
       "lon": -96.57199,
@@ -4973,9 +4855,9 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 24,
+      "temperatureMin": 23,
       "maxPrecipProbability": 0,
-      "maxWindMph": 20,
+      "maxWindMph": 15,
       "lat": 43.70943,
       "lon": -98.0298,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=43.7094&lon=-98.0298",
@@ -5031,7 +4913,7 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 23,
+      "temperatureMin": 22,
       "maxPrecipProbability": 0,
       "maxWindMph": 15,
       "lat": 43.54369,
@@ -5774,7 +5656,7 @@
       "alerts": [
         {
           "event": "Coastal Flood Warning",
-          "headline": "Coastal Flood Warning issued November 29 at 11:54AM PST until November 30 at 1:00PM PST by NWS Seattle WA",
+          "headline": "Coastal Flood Warning issued November 29 at 2:49PM PST until November 30 at 1:00PM PST by NWS Seattle WA",
           "severity": "Severe",
           "ends": "2026-11-30T13:00:00-08:00"
         }
@@ -5962,7 +5844,7 @@
       "alerts": [
         {
           "event": "Coastal Flood Warning",
-          "headline": "Coastal Flood Warning issued November 29 at 11:54AM PST until November 30 at 1:00PM PST by NWS Seattle WA",
+          "headline": "Coastal Flood Warning issued November 29 at 2:49PM PST until November 30 at 1:00PM PST by NWS Seattle WA",
           "severity": "Severe",
           "ends": "2026-11-30T13:00:00-08:00"
         }
@@ -6030,7 +5912,7 @@
       "alerts": [
         {
           "event": "Coastal Flood Warning",
-          "headline": "Coastal Flood Warning issued November 29 at 11:54AM PST until November 30 at 1:00PM PST by NWS Seattle WA",
+          "headline": "Coastal Flood Warning issued November 29 at 2:49PM PST until November 30 at 1:00PM PST by NWS Seattle WA",
           "severity": "Severe",
           "ends": "2026-11-30T13:00:00-08:00"
         }
@@ -6355,8 +6237,8 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 30,
-      "maxPrecipProbability": 1,
-      "maxWindMph": 23,
+      "maxPrecipProbability": 6,
+      "maxWindMph": 22,
       "lat": 42.86663,
       "lon": -106.31308,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=42.8666&lon=-106.3131",
@@ -6413,7 +6295,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 27,
-      "maxPrecipProbability": 3,
+      "maxPrecipProbability": 15,
       "maxWindMph": 35,
       "lat": 41.13998,
       "lon": -104.82025,
@@ -6586,11 +6468,11 @@
       "notes": [],
       "status": "CLEAR",
       "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": null,
-      "forecast": null,
+      "timing": "2026-12-02T17:00:00-07:00",
+      "forecast": "Slight Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 25,
-      "maxPrecipProbability": 4,
+      "maxPrecipProbability": 15,
       "maxWindMph": 25,
       "lat": 41.31137,
       "lon": -105.5911,
@@ -6648,7 +6530,7 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 23,
+      "temperatureMin": 25,
       "maxPrecipProbability": 8,
       "maxWindMph": 12,
       "lat": 41.58746,
@@ -6708,7 +6590,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 22,
-      "maxPrecipProbability": 2,
+      "maxPrecipProbability": 8,
       "maxWindMph": 5,
       "lat": 44.79719,
       "lon": -106.95618,
@@ -6757,10 +6639,10 @@
       ],
       "status": "WATCH",
       "reason": "Winter precipitation signal within 72 hours",
-      "timing": "2026-12-01T00:00:00-09:00",
+      "timing": "2026-12-01T03:00:00-09:00",
       "forecast": "Slight Chance Light Snow; Chance Light Snow",
       "alerts": [],
-      "temperatureMin": 27,
+      "temperatureMin": 29,
       "maxPrecipProbability": 100,
       "maxWindMph": 10,
       "lat": 58.30194,
@@ -6770,10 +6652,10 @@
         {
           "status": "WATCH",
           "reason": "Winter precipitation signal within 72 hours",
-          "timing": "2026-12-01T00:00:00-09:00",
+          "timing": "2026-12-01T03:00:00-09:00",
           "forecast": "Slight Chance Light Snow; Chance Light Snow",
           "alerts": [],
-          "temperatureMin": 27,
+          "temperatureMin": 29,
           "maxPrecipProbability": 100,
           "maxWindMph": 10,
           "lat": 58.30194,
@@ -6898,7 +6780,7 @@
       "alerts": [
         {
           "event": "Wind Advisory",
-          "headline": "Wind Advisory issued November 29 at 10:17AM PST until November 30 at 10:00AM PST by NWS Reno NV",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
           "severity": "Moderate",
           "ends": "2026-11-30T10:00:00-08:00"
         }
@@ -6918,7 +6800,7 @@
           "alerts": [
             {
               "event": "Wind Advisory",
-              "headline": "Wind Advisory issued November 29 at 10:17AM PST until November 30 at 10:00AM PST by NWS Reno NV",
+              "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
               "severity": "Moderate",
               "ends": "2026-11-30T10:00:00-08:00"
             }
@@ -6952,12 +6834,12 @@
       ],
       "status": "PREPARE",
       "reason": "Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T16:00:00-08:00",
-      "forecast": "Chance Light Snow",
+      "timing": "2026-11-29T19:00:00-08:00",
+      "forecast": "Chance Light Snow; Light Snow",
       "alerts": [
         {
           "event": "Wind Advisory",
-          "headline": "Wind Advisory issued November 29 at 10:17AM PST until November 30 at 10:00AM PST by NWS Reno NV",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
           "severity": "Moderate",
           "ends": "2026-11-30T10:00:00-08:00"
         }
@@ -6972,12 +6854,12 @@
         {
           "status": "PREPARE",
           "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T16:00:00-08:00",
-          "forecast": "Chance Light Snow",
+          "timing": "2026-11-29T19:00:00-08:00",
+          "forecast": "Chance Light Snow; Light Snow",
           "alerts": [
             {
               "event": "Wind Advisory",
-              "headline": "Wind Advisory issued November 29 at 10:17AM PST until November 30 at 10:00AM PST by NWS Reno NV",
+              "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
               "severity": "Moderate",
               "ends": "2026-11-30T10:00:00-08:00"
             }
@@ -7062,13 +6944,13 @@
       "alerts": [
         {
           "event": "Wind Advisory",
-          "headline": "Wind Advisory issued November 29 at 10:17AM PST until November 30 at 1:00PM PST by NWS Reno NV",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 1:00PM PST by NWS Reno NV",
           "severity": "Moderate",
           "ends": "2026-11-30T13:00:00-08:00"
         }
       ],
       "temperatureMin": 25,
-      "maxPrecipProbability": 99,
+      "maxPrecipProbability": 93,
       "maxWindMph": 15,
       "lat": 40.306,
       "lon": -121.00579,
@@ -7082,13 +6964,13 @@
           "alerts": [
             {
               "event": "Wind Advisory",
-              "headline": "Wind Advisory issued November 29 at 10:17AM PST until November 30 at 1:00PM PST by NWS Reno NV",
+              "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 1:00PM PST by NWS Reno NV",
               "severity": "Moderate",
               "ends": "2026-11-30T13:00:00-08:00"
             }
           ],
           "temperatureMin": 25,
-          "maxPrecipProbability": 99,
+          "maxPrecipProbability": 93,
           "maxWindMph": 15,
           "lat": 40.306,
           "lon": -121.00579,
@@ -7121,8 +7003,8 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 21,
-      "maxPrecipProbability": 0,
-      "maxWindMph": 14,
+      "maxPrecipProbability": 15,
+      "maxWindMph": 8,
       "lat": 40.25026,
       "lon": -103.79995,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=40.2503&lon=-103.7999",
@@ -7134,8 +7016,8 @@
           "forecast": null,
           "alerts": [],
           "temperatureMin": 21,
-          "maxPrecipProbability": 0,
-          "maxWindMph": 14,
+          "maxPrecipProbability": 15,
+          "maxWindMph": 8,
           "lat": 40.25026,
           "lon": -103.79995,
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=40.2503&lon=-103.7999",
@@ -7166,7 +7048,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 31,
-      "maxPrecipProbability": 22,
+      "maxPrecipProbability": 47,
       "maxWindMph": 15,
       "lat": 39.06387,
       "lon": -108.55065,
@@ -7179,7 +7061,7 @@
           "forecast": null,
           "alerts": [],
           "temperatureMin": 31,
-          "maxPrecipProbability": 22,
+          "maxPrecipProbability": 47,
           "maxWindMph": 15,
           "lat": 39.06387,
           "lon": -108.55065,
@@ -7209,26 +7091,26 @@
       "roadSources": [
         "https://www.cotrip.org/"
       ],
-      "status": "CLEAR",
-      "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": null,
-      "forecast": null,
+      "status": "WATCH",
+      "reason": "Winter precipitation signal within 72 hours",
+      "timing": "2026-12-02T17:00:00-07:00",
+      "forecast": "Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 28,
-      "maxPrecipProbability": 8,
+      "maxPrecipProbability": 48,
       "maxWindMph": 18,
       "lat": 39.7061,
       "lon": -105.6975,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=39.7061&lon=-105.6975",
       "points": [
         {
-          "status": "CLEAR",
-          "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
+          "timing": "2026-12-02T17:00:00-07:00",
+          "forecast": "Chance Snow Showers",
           "alerts": [],
           "temperatureMin": 28,
-          "maxPrecipProbability": 8,
+          "maxPrecipProbability": 48,
           "maxWindMph": 18,
           "lat": 39.7061,
           "lon": -105.6975,
@@ -7236,13 +7118,13 @@
           "query": "Georgetown, Colorado"
         },
         {
-          "status": "CLEAR",
-          "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
+          "timing": "2026-12-02T17:00:00-07:00",
+          "forecast": "Chance Snow Showers",
           "alerts": [],
           "temperatureMin": 11,
-          "maxPrecipProbability": 12,
+          "maxPrecipProbability": 50,
           "maxWindMph": 10,
           "lat": 39.63214,
           "lon": -106.07428,
@@ -7250,13 +7132,13 @@
           "query": "Silverthorne, Colorado"
         },
         {
-          "status": "CLEAR",
-          "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
+          "timing": "2026-12-02T17:00:00-07:00",
+          "forecast": "Chance Snow Showers",
           "alerts": [],
           "temperatureMin": 19,
-          "maxPrecipProbability": 12,
+          "maxPrecipProbability": 51,
           "maxWindMph": 10,
           "lat": 39.64026,
           "lon": -106.3742,
@@ -7290,7 +7172,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 29,
-      "maxPrecipProbability": 3,
+      "maxPrecipProbability": 37,
       "maxWindMph": 15,
       "lat": 39.09166,
       "lon": -104.87276,
@@ -7303,7 +7185,7 @@
           "forecast": null,
           "alerts": [],
           "temperatureMin": 29,
-          "maxPrecipProbability": 3,
+          "maxPrecipProbability": 37,
           "maxWindMph": 15,
           "lat": 39.09166,
           "lon": -104.87276,
@@ -7336,7 +7218,7 @@
       "forecast": "Slight Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 18,
-      "maxPrecipProbability": 86,
+      "maxPrecipProbability": 94,
       "maxWindMph": 15,
       "lat": 37.81194,
       "lon": -107.66451,
@@ -7349,7 +7231,7 @@
           "forecast": "Slight Chance Snow Showers",
           "alerts": [],
           "temperatureMin": 18,
-          "maxPrecipProbability": 86,
+          "maxPrecipProbability": 94,
           "maxWindMph": 15,
           "lat": 37.81194,
           "lon": -107.66451,
@@ -7383,7 +7265,7 @@
       "forecast": "Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 21,
-      "maxPrecipProbability": 83,
+      "maxPrecipProbability": 91,
       "maxWindMph": 20,
       "lat": 37.67,
       "lon": -106.63976,
@@ -7396,7 +7278,7 @@
           "forecast": "Chance Snow Showers",
           "alerts": [],
           "temperatureMin": 21,
-          "maxPrecipProbability": 83,
+          "maxPrecipProbability": 91,
           "maxWindMph": 20,
           "lat": 37.67,
           "lon": -106.63976,
@@ -7551,12 +7433,12 @@
       "roadSources": [
         "https://511.idaho.gov/roadconditions"
       ],
-      "status": "PREPARE",
-      "reason": "Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T14:00:00-08:00",
-      "forecast": "Chance Rain And Snow; Rain And Snow",
+      "status": "WATCH",
+      "reason": "Winter precipitation signal within 72 hours",
+      "timing": "2026-12-01T01:00:00-08:00",
+      "forecast": "Rain And Snow; Chance Rain And Snow",
       "alerts": [],
-      "temperatureMin": 33,
+      "temperatureMin": 32,
       "maxPrecipProbability": 100,
       "maxWindMph": 7,
       "lat": 47.47409,
@@ -7564,12 +7446,12 @@
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=47.4741&lon=-115.9279",
       "points": [
         {
-          "status": "PREPARE",
-          "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T14:00:00-08:00",
-          "forecast": "Chance Rain And Snow; Rain And Snow",
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
+          "timing": "2026-12-01T01:00:00-08:00",
+          "forecast": "Rain And Snow; Chance Rain And Snow",
           "alerts": [],
-          "temperatureMin": 33,
+          "temperatureMin": 32,
           "maxPrecipProbability": 100,
           "maxWindMph": 7,
           "lat": 47.47409,
@@ -7648,8 +7530,8 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 24,
-      "maxPrecipProbability": 7,
+      "temperatureMin": 28,
+      "maxPrecipProbability": 1,
       "maxWindMph": 15,
       "lat": 43.64801,
       "lon": -93.36827,
@@ -7661,8 +7543,8 @@
           "timing": null,
           "forecast": null,
           "alerts": [],
-          "temperatureMin": 24,
-          "maxPrecipProbability": 7,
+          "temperatureMin": 28,
+          "maxPrecipProbability": 1,
           "maxWindMph": 15,
           "lat": 43.64801,
           "lon": -93.36827,
@@ -7690,11 +7572,11 @@
       ],
       "status": "CLEAR",
       "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": null,
-      "forecast": null,
+      "timing": "2026-11-29T21:00:00-06:00",
+      "forecast": "Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 15,
-      "maxPrecipProbability": 1,
+      "maxPrecipProbability": 16,
       "maxWindMph": 12,
       "lat": 46.87386,
       "lon": -96.76951,
@@ -7703,11 +7585,11 @@
         {
           "status": "CLEAR",
           "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "timing": "2026-11-29T21:00:00-06:00",
+          "forecast": "Chance Snow Showers",
           "alerts": [],
           "temperatureMin": 15,
-          "maxPrecipProbability": 1,
+          "maxPrecipProbability": 16,
           "maxWindMph": 12,
           "lat": 46.87386,
           "lon": -96.76951,
@@ -7761,8 +7643,8 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 26,
-      "maxPrecipProbability": 6,
+      "temperatureMin": 28,
+      "maxPrecipProbability": 2,
       "maxWindMph": 10,
       "lat": 44.97997,
       "lon": -93.26384,
@@ -7774,8 +7656,8 @@
           "timing": null,
           "forecast": null,
           "alerts": [],
-          "temperatureMin": 26,
-          "maxPrecipProbability": 6,
+          "temperatureMin": 28,
+          "maxPrecipProbability": 2,
           "maxWindMph": 10,
           "lat": 44.97997,
           "lon": -93.26384,
@@ -7801,27 +7683,27 @@
       "roadSources": [
         "https://www.511mt.net/"
       ],
-      "status": "CLEAR",
-      "reason": "No meaningful winter-weather signal in the next 72 hours",
+      "status": "WATCH",
+      "reason": "Winter precipitation signal within 72 hours",
       "timing": "2026-11-29T20:00:00-07:00",
       "forecast": "Slight Chance Rain And Snow Showers",
       "alerts": [],
       "temperatureMin": 28,
-      "maxPrecipProbability": 17,
-      "maxWindMph": 28,
+      "maxPrecipProbability": 25,
+      "maxWindMph": 31,
       "lat": 45.66244,
       "lon": -110.56104,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=45.6624&lon=-110.5610",
       "points": [
         {
-          "status": "CLEAR",
-          "reason": "No meaningful winter-weather signal in the next 72 hours",
+          "status": "WATCH",
+          "reason": "Winter precipitation signal within 72 hours",
           "timing": "2026-11-29T20:00:00-07:00",
           "forecast": "Slight Chance Rain And Snow Showers",
           "alerts": [],
           "temperatureMin": 28,
-          "maxPrecipProbability": 17,
-          "maxWindMph": 28,
+          "maxPrecipProbability": 25,
+          "maxWindMph": 31,
           "lat": 45.66244,
           "lon": -110.56104,
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=45.6624&lon=-110.5610",
@@ -7853,7 +7735,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 22,
-      "maxPrecipProbability": 12,
+      "maxPrecipProbability": 6,
       "maxWindMph": 8,
       "lat": 46.00382,
       "lon": -112.53474,
@@ -7866,7 +7748,7 @@
           "forecast": null,
           "alerts": [],
           "temperatureMin": 22,
-          "maxPrecipProbability": 12,
+          "maxPrecipProbability": 6,
           "maxWindMph": 8,
           "lat": 46.00382,
           "lon": -112.53474,
@@ -7894,8 +7776,8 @@
       ],
       "status": "PREPARE",
       "reason": "Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T15:00:00-07:00",
-      "forecast": "Slight Chance Rain And Snow; Slight Chance Freezing Rain",
+      "timing": "2026-11-29T20:00:00-07:00",
+      "forecast": "Slight Chance Freezing Rain",
       "alerts": [],
       "temperatureMin": 32,
       "maxPrecipProbability": 74,
@@ -7907,8 +7789,8 @@
         {
           "status": "PREPARE",
           "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T15:00:00-07:00",
-          "forecast": "Slight Chance Rain And Snow; Slight Chance Freezing Rain",
+          "timing": "2026-11-29T20:00:00-07:00",
+          "forecast": "Slight Chance Freezing Rain",
           "alerts": [],
           "temperatureMin": 32,
           "maxPrecipProbability": 74,
@@ -7986,10 +7868,10 @@
       ],
       "status": "PREPARE",
       "reason": "Winter precipitation signal within 24 hours",
-      "timing": "2026-11-29T16:00:00-07:00",
-      "forecast": "Slight Chance Light Snow",
+      "timing": "2026-11-29T21:00:00-07:00",
+      "forecast": "Slight Chance Light Snow; Chance Light Snow",
       "alerts": [],
-      "temperatureMin": 30,
+      "temperatureMin": 29,
       "maxPrecipProbability": 66,
       "maxWindMph": 26,
       "lat": 48.44136,
@@ -7999,10 +7881,10 @@
         {
           "status": "PREPARE",
           "reason": "Winter precipitation signal within 24 hours",
-          "timing": "2026-11-29T16:00:00-07:00",
-          "forecast": "Slight Chance Light Snow",
+          "timing": "2026-11-29T21:00:00-07:00",
+          "forecast": "Slight Chance Light Snow; Chance Light Snow",
           "alerts": [],
-          "temperatureMin": 30,
+          "temperatureMin": 29,
           "maxPrecipProbability": 66,
           "maxWindMph": 26,
           "lat": 48.44136,
@@ -8035,7 +7917,7 @@
       "timing": "2026-12-01T06:00:00-06:00",
       "forecast": "Slight Chance Light Snow",
       "alerts": [],
-      "temperatureMin": 25,
+      "temperatureMin": 23,
       "maxPrecipProbability": 20,
       "maxWindMph": 12,
       "lat": 46.80833,
@@ -8048,7 +7930,7 @@
           "timing": "2026-12-01T06:00:00-06:00",
           "forecast": "Slight Chance Light Snow",
           "alerts": [],
-          "temperatureMin": 25,
+          "temperatureMin": 23,
           "maxPrecipProbability": 20,
           "maxWindMph": 12,
           "lat": 46.80833,
@@ -8080,7 +7962,7 @@
       "timing": "2026-12-01T02:00:00-07:00",
       "forecast": "Slight Chance Light Snow",
       "alerts": [],
-      "temperatureMin": 26,
+      "temperatureMin": 23,
       "maxPrecipProbability": 20,
       "maxWindMph": 16,
       "lat": 46.87918,
@@ -8093,7 +7975,7 @@
           "timing": "2026-12-01T02:00:00-07:00",
           "forecast": "Slight Chance Light Snow",
           "alerts": [],
-          "temperatureMin": 26,
+          "temperatureMin": 23,
           "maxPrecipProbability": 20,
           "maxWindMph": 16,
           "lat": 46.87918,
@@ -8123,11 +8005,11 @@
       ],
       "status": "CLEAR",
       "reason": "No meaningful winter-weather signal in the next 72 hours",
-      "timing": null,
-      "forecast": null,
+      "timing": "2026-11-29T21:00:00-06:00",
+      "forecast": "Chance Snow Showers",
       "alerts": [],
       "temperatureMin": 15,
-      "maxPrecipProbability": 1,
+      "maxPrecipProbability": 16,
       "maxWindMph": 12,
       "lat": 46.87719,
       "lon": -96.7898,
@@ -8136,11 +8018,11 @@
         {
           "status": "CLEAR",
           "reason": "No meaningful winter-weather signal in the next 72 hours",
-          "timing": null,
-          "forecast": null,
+          "timing": "2026-11-29T21:00:00-06:00",
+          "forecast": "Chance Snow Showers",
           "alerts": [],
           "temperatureMin": 15,
-          "maxPrecipProbability": 1,
+          "maxPrecipProbability": 16,
           "maxWindMph": 12,
           "lat": 46.87719,
           "lon": -96.7898,
@@ -8173,7 +8055,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 14,
-      "maxPrecipProbability": 1,
+      "maxPrecipProbability": 14,
       "maxWindMph": 10,
       "lat": 47.92526,
       "lon": -97.03285,
@@ -8186,7 +8068,7 @@
           "forecast": null,
           "alerts": [],
           "temperatureMin": 14,
-          "maxPrecipProbability": 1,
+          "maxPrecipProbability": 14,
           "maxWindMph": 10,
           "lat": 47.92526,
           "lon": -97.03285,
@@ -8218,7 +8100,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 25,
-      "maxPrecipProbability": 0,
+      "maxPrecipProbability": 3,
       "maxWindMph": 10,
       "lat": 41.12389,
       "lon": -100.76542,
@@ -8231,7 +8113,7 @@
           "forecast": null,
           "alerts": [],
           "temperatureMin": 25,
-          "maxPrecipProbability": 0,
+          "maxPrecipProbability": 3,
           "maxWindMph": 10,
           "lat": 41.12389,
           "lon": -100.76542,
@@ -8264,7 +8146,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 28,
-      "maxPrecipProbability": 0,
+      "maxPrecipProbability": 1,
       "maxWindMph": 12,
       "lat": 41.25626,
       "lon": -95.94043,
@@ -8277,7 +8159,7 @@
           "forecast": null,
           "alerts": [],
           "temperatureMin": 28,
-          "maxPrecipProbability": 0,
+          "maxPrecipProbability": 1,
           "maxWindMph": 12,
           "lat": 41.25626,
           "lon": -95.94043,
@@ -8310,7 +8192,7 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 25,
-      "maxPrecipProbability": 2,
+      "maxPrecipProbability": 5,
       "maxWindMph": 15,
       "lat": 41.14276,
       "lon": -102.97798,
@@ -8323,7 +8205,7 @@
           "forecast": null,
           "alerts": [],
           "temperatureMin": 25,
-          "maxPrecipProbability": 2,
+          "maxPrecipProbability": 5,
           "maxWindMph": 15,
           "lat": 41.14276,
           "lon": -102.97798,
@@ -8444,10 +8326,17 @@
       "reason": "Winter precipitation signal within 72 hours",
       "timing": "2026-12-01T01:00:00-08:00",
       "forecast": "Rain And Snow Likely; Rain And Snow",
-      "alerts": [],
+      "alerts": [
+        {
+          "event": "Wind Advisory",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
+          "severity": "Moderate",
+          "ends": "2026-11-30T10:00:00-08:00"
+        }
+      ],
       "temperatureMin": 31,
       "maxPrecipProbability": 85,
-      "maxWindMph": 20,
+      "maxWindMph": 25,
       "lat": 39.1638,
       "lon": -119.7674,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=39.1638&lon=-119.7674",
@@ -8457,10 +8346,17 @@
           "reason": "Winter precipitation signal within 72 hours",
           "timing": "2026-12-01T01:00:00-08:00",
           "forecast": "Rain And Snow Likely; Rain And Snow",
-          "alerts": [],
+          "alerts": [
+            {
+              "event": "Wind Advisory",
+              "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
+              "severity": "Moderate",
+              "ends": "2026-11-30T10:00:00-08:00"
+            }
+          ],
           "temperatureMin": 31,
           "maxPrecipProbability": 85,
-          "maxWindMph": 20,
+          "maxWindMph": 25,
           "lat": 39.1638,
           "lon": -119.7674,
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=39.1638&lon=-119.7674",
@@ -8536,7 +8432,14 @@
       "reason": "Winter precipitation signal within 72 hours",
       "timing": "2026-11-30T22:00:00-08:00",
       "forecast": "Chance Rain And Snow; Rain And Snow",
-      "alerts": [],
+      "alerts": [
+        {
+          "event": "Wind Advisory",
+          "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
+          "severity": "Moderate",
+          "ends": "2026-11-30T10:00:00-08:00"
+        }
+      ],
       "temperatureMin": 34,
       "maxPrecipProbability": 93,
       "maxWindMph": 25,
@@ -8549,7 +8452,14 @@
           "reason": "Winter precipitation signal within 72 hours",
           "timing": "2026-11-30T22:00:00-08:00",
           "forecast": "Chance Rain And Snow; Rain And Snow",
-          "alerts": [],
+          "alerts": [
+            {
+              "event": "Wind Advisory",
+              "headline": "Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV",
+              "severity": "Moderate",
+              "ends": "2026-11-30T10:00:00-08:00"
+            }
+          ],
           "temperatureMin": 34,
           "maxPrecipProbability": 93,
           "maxWindMph": 25,
@@ -8760,8 +8670,8 @@
       "roadSources": [
         "https://tripcheck.com/DynamicReports/Report/RoadConditions"
       ],
-      "status": "WATCH",
-      "reason": "Winter precipitation signal within 72 hours",
+      "status": "PREPARE",
+      "reason": "Winter precipitation signal within 24 hours",
       "timing": "2026-11-30T16:00:00-08:00",
       "forecast": "Rain And Snow Likely; Rain And Snow",
       "alerts": [],
@@ -8773,8 +8683,8 @@
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=45.3040&lon=-121.7548",
       "points": [
         {
-          "status": "WATCH",
-          "reason": "Winter precipitation signal within 72 hours",
+          "status": "PREPARE",
+          "reason": "Winter precipitation signal within 24 hours",
           "timing": "2026-11-30T16:00:00-08:00",
           "forecast": "Rain And Snow Likely; Rain And Snow",
           "alerts": [],
@@ -8866,7 +8776,7 @@
       ],
       "temperatureMin": 35,
       "maxPrecipProbability": 95,
-      "maxWindMph": 26,
+      "maxWindMph": 21,
       "lat": 42.19458,
       "lon": -122.70948,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1946&lon=-122.7095",
@@ -8886,7 +8796,7 @@
           ],
           "temperatureMin": 35,
           "maxPrecipProbability": 95,
-          "maxWindMph": 26,
+          "maxWindMph": 21,
           "lat": 42.19458,
           "lon": -122.70948,
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1946&lon=-122.7095",
@@ -8976,9 +8886,9 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 24,
+      "temperatureMin": 23,
       "maxPrecipProbability": 0,
-      "maxWindMph": 20,
+      "maxWindMph": 15,
       "lat": 43.70943,
       "lon": -98.0298,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=43.7094&lon=-98.0298",
@@ -8989,9 +8899,9 @@
           "timing": null,
           "forecast": null,
           "alerts": [],
-          "temperatureMin": 24,
+          "temperatureMin": 23,
           "maxPrecipProbability": 0,
-          "maxWindMph": 20,
+          "maxWindMph": 15,
           "lat": 43.70943,
           "lon": -98.0298,
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=43.7094&lon=-98.0298",
@@ -9022,7 +8932,7 @@
       "timing": null,
       "forecast": null,
       "alerts": [],
-      "temperatureMin": 23,
+      "temperatureMin": 22,
       "maxPrecipProbability": 0,
       "maxWindMph": 15,
       "lat": 43.54369,
@@ -9035,7 +8945,7 @@
           "timing": null,
           "forecast": null,
           "alerts": [],
-          "temperatureMin": 23,
+          "temperatureMin": 22,
           "maxPrecipProbability": 0,
           "maxWindMph": 15,
           "lat": 43.54369,
@@ -9438,7 +9348,7 @@
       "alerts": [
         {
           "event": "Coastal Flood Warning",
-          "headline": "Coastal Flood Warning issued November 29 at 11:54AM PST until November 30 at 1:00PM PST by NWS Seattle WA",
+          "headline": "Coastal Flood Warning issued November 29 at 2:49PM PST until November 30 at 1:00PM PST by NWS Seattle WA",
           "severity": "Severe",
           "ends": "2026-11-30T13:00:00-08:00"
         }
@@ -9458,7 +9368,7 @@
           "alerts": [
             {
               "event": "Coastal Flood Warning",
-              "headline": "Coastal Flood Warning issued November 29 at 11:54AM PST until November 30 at 1:00PM PST by NWS Seattle WA",
+              "headline": "Coastal Flood Warning issued November 29 at 2:49PM PST until November 30 at 1:00PM PST by NWS Seattle WA",
               "severity": "Severe",
               "ends": "2026-11-30T13:00:00-08:00"
             }
@@ -9479,7 +9389,7 @@
           "alerts": [
             {
               "event": "Coastal Flood Warning",
-              "headline": "Coastal Flood Warning issued November 29 at 11:54AM PST until November 30 at 1:00PM PST by NWS Seattle WA",
+              "headline": "Coastal Flood Warning issued November 29 at 2:49PM PST until November 30 at 1:00PM PST by NWS Seattle WA",
               "severity": "Severe",
               "ends": "2026-11-30T13:00:00-08:00"
             }
@@ -9655,8 +9565,8 @@
       "forecast": null,
       "alerts": [],
       "temperatureMin": 30,
-      "maxPrecipProbability": 1,
-      "maxWindMph": 23,
+      "maxPrecipProbability": 6,
+      "maxWindMph": 22,
       "lat": 42.86663,
       "lon": -106.31308,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=42.8666&lon=-106.3131",
@@ -9668,8 +9578,8 @@
           "forecast": null,
           "alerts": [],
           "temperatureMin": 30,
-          "maxPrecipProbability": 1,
-          "maxWindMph": 23,
+          "maxPrecipProbability": 6,
+          "maxWindMph": 22,
           "lat": 42.86663,
           "lon": -106.31308,
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=42.8666&lon=-106.3131",
@@ -9702,14 +9612,14 @@
       "alerts": [
         {
           "event": "High Wind Watch",
-          "headline": "High Wind Watch issued November 29 at 11:24AM MST until December 1 at 5:00AM MST by NWS Cheyenne WY",
+          "headline": "High Wind Watch issued November 29 at 6:54PM MST until December 1 at 5:00AM MST by NWS Cheyenne WY",
           "severity": "Severe",
           "ends": "2026-12-01T05:00:00-07:00"
         }
       ],
       "temperatureMin": 29,
       "maxPrecipProbability": 16,
-      "maxWindMph": 35,
+      "maxWindMph": 30,
       "lat": 41.68746,
       "lon": -106.41335,
       "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=41.6875&lon=-106.4133",
@@ -9722,14 +9632,14 @@
           "alerts": [
             {
               "event": "High Wind Watch",
-              "headline": "High Wind Watch issued November 29 at 11:24AM MST until December 1 at 5:00AM MST by NWS Cheyenne WY",
+              "headline": "High Wind Watch issued November 29 at 6:54PM MST until December 1 at 5:00AM MST by NWS Cheyenne WY",
               "severity": "Severe",
               "ends": "2026-12-01T05:00:00-07:00"
             }
           ],
           "temperatureMin": 29,
           "maxPrecipProbability": 16,
-          "maxWindMph": 35,
+          "maxWindMph": 30,
           "lat": 41.68746,
           "lon": -106.41335,
           "weatherUrl": "https://forecast.weather.gov/MapClick.php?lat=41.6875&lon=-106.4133",
@@ -9788,7 +9698,7 @@
           "timing": null,
           "forecast": null,
           "alerts": [],
-          "temperatureMin": 23,
+          "temperatureMin": 25,
           "maxPrecipProbability": 8,
           "maxWindMph": 12,
           "lat": 41.58746,
